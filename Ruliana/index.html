@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Professional Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#home" class="logo"> Ruliana</a>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="avatar">
+                <img src="img/hero-image.jpg" alt="Profil Avatar" class="hero-image">
+            </div>
+            <h1>Front-End Developer, Creative & UI/UX Designer</h1>
+            <p>I create beautiful and functional digital experiences that help businesses achieve their goals.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">
+                    <i class="fas fa-eye"></i> View My Work
+                </a>
+                <button class="btn btn-secondary" id="download-cv-btn">
+                    <i class="fas fa-download"></i> Download CV
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Portfolio</h2>
+                <p>Here are some of my recent projects that showcase my skills and expertise</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="img/podcast1.jpg" alt="E-commerce website design" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h3>Podcast shooting and editing</h3>
+                        <p>A modern e-commerce solution with seamless user experience and payment integration.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Canon</span>
+                            <span class="tag">Sony</span>
+                            <span class="tag">Capcut</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/hero-image.jpg" alt="E-commerce website design" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h3>Shooting and editing behind-the-scenes</h3>
+                        <p>A modern e-commerce solution with seamless user experience and payment integration.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Canon</span>
+                            <span class="tag">Sony</span>
+                            <span class="tag">Capcut</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/hero-image.jpg" alt="Mobile app design" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h3>Animation</h3>
+                        <p>A mobile application for tracking workouts, nutrition, and fitness progress.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Ibis Paint X</span>
+                            <span class="tag">Flipaclip</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/hero-image.jpg" alt="Mobile app design" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h3>Instagram Carousel</h3>
+                        <p>A mobile application for tracking workouts, nutrition, and fitness progress.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Canva</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/hero-image.jpg" alt="Dashboard design" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h3>Landing Page Design</h3>
+                        <p>A comprehensive dashboard for visualizing business metrics and KPIs.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/hero-image.jpg" alt="Dashboard design" class="portfolio-img">
+                    <!-- https://placeholder-image-service.onrender.com/image/400x200?prompt=Dashboard interface with data visualization and analytics&id=portfolio-3 -->
+                    <div class="portfolio-content">
+                        <h3>Poster</h3>
+                        <p>A comprehensive dashboard for visualizing business metrics and KPIs.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">PixelLab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Skills</h2>
+                <p>I specialize in these technologies and continue to expand my knowledge</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i>Frontend</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>HTML</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 90%; width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 85%; width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>JavaScript</span>
+                            <span>78%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 78%; width: 78%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Visual Studio Code</span>
+                            <span>-</span>
+                        </div>
+                        <div class="skill-bar">
+                            <!-- <div class="skill-progress" style="--target-width: 100%; width: 100%;"></div> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-video"></i>Editing</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Capcut</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 88%; width: 88%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Adobe Premiere</span>
+                            <!-- <span>60%</span> -->
+                        </div>
+                        <!-- <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 60%; width: 60%;"></div>
+                        </div> -->
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Alight Motion</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 75%; width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i> Design in Desktop</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>UI/UX Design</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 90%; width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Figma</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 85%; width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Photoshop</span>
+                            <!-- <span>70%</span> -->
+                        </div>
+                        <!-- <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 70%; width: 70%;"></div>
+                        </div> -->
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CorelDRAW</span>
+                            <!-- <span>60%</span> -->
+                        </div>
+                        <!-- <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 60%; width: 60%;"></div>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i> Design in Mobile</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>PixelLab</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 95%; width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Canva</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 95%; width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Ibis Pain X</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 75%; width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i>Video</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Mobile Camera</span>
+                            <span>97%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 97%; width: 97%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Cannon Camera</span>
+                            <!-- <span>50%</span> -->
+                        </div>
+                        <!-- <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 50%; width: 50%;"></div>
+                        </div> -->
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Sonny Camera</span>
+                            <!-- <span>70%</span> -->
+                        </div>
+                        <!-- <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 70%; width: 70%;"></div>
+                        </div> -->
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i>Animation</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Flipaclip</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 100%; width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i>MS Office</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Word</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 80%; width: 80%;"></div>
+                        </div>
+                        <div class="skill-header">
+                            <span>Excel</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 70%; width: 70%;"></div>
+                        </div>
+                        <div class="skill-header">
+                            <span>PowerPoint</span>
+                            <span>77%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 77%; width: 77%;"></div>
+                        </div>
+                        <div class="skill-header">
+                            <span>Google Docs</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 95%; width: 95%;"></div>
+                        </div>
+                        <div class="skill-header">
+                            <span>Google Spreadsheets</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target-width: 95%; width: 95%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Learn more about my background, experience, and passion for technology</p>
+            </div>
+            <div class="about-content">
+                <div>
+                    <img src="img/hero-image.jpg" alt="Professional developer at work" class="about-img">
+                </div>
+                <div class="about-text">
+                    <h3>Front-End Developer, Creative & UI/UX Designer</h3>
+                    <p>With over 1 years of experience in web development, I specialize in creating digital solutions that are both beautiful and functional. My passion lies in solving complex problems through clean code and intuitive design.</p>
+                    <p>I believe in continuous learning and staying up-to-date with the latest technologies and design trends to deliver cutting-edge solutions to my clients.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects ongoing</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">30+</div>
+                            <div class="stat-label">Total Clients</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" id="number">0+</div>
+                            <div class="stat-label">Visited</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach out for collaborations or just a friendly hello</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ruliana.id12@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(+62) 821-1399-6496</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>Whatsapp</h4>
+                            <p>0856-2492-3751</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Cianjur, Indonesia</p>
+                        </div>
+                    </div>
+                    <!-- <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Availability</h4>
+                            <p>Monday - Friday: 9AM - 6PM</p>
+                        </div>
+                    </div> -->
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">Ruliana</div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Ruliana. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <button class="chat-toggle" id="chat-toggle">
+            <i class="fa-solid fa-comment fa-beat"></i>
+        </button>
+        <div class="chat-box" id="chat-box">
+            <div class="chat-header">
+                <h3>Chat with Me</h3>
+                <button class="chat-close" id="chat-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message received">
+                    Hi, saya R!<br>Ada yang bisa saya bantu?
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button class="chat-send" id="chat-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Modal -->
+    <div class="cv-modal" id="cv-modal">
+        <div class="cv-modal-content">
+            <div class="cv-modal-header">
+                <h3>Download My CV</h3>
+                <button class="cv-modal-close" id="cv-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cv-modal-body">
+                <div class="cv-preview">
+                    <img src="img/hero-image.jpg" alt="CV Preview" class="cv-image">
+                </div>
+                <div class="cv-options">
+                    <a href="#" class="btn btn-primary" id="download-pdf">
+                        <i class="fas fa-file-pdf"></i> Download PDF
+                    </a>
+                    <a href="#" class="btn btn-secondary" id="download-image">
+                        <i class="fas fa-image"></i> Download Image
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
